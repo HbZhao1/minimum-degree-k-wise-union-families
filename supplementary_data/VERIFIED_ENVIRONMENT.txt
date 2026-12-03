@@ -42,7 +42,7 @@ The manuscript places the four-wise proof in Section 2, the three-wise
 proof in Section 3, the local statistics in Appendix A, and verification
 and stability margins in Appendix B.
 
-File identity audit:
+File identity audit (at the time of the recorded verification):
 The 31 certificate JSON files, two JSON manifests, two binary data files,
 seven Python files (including verify_all.py), and two C++ files in this
 directory are byte-for-byte identical to the corresponding files in the
@@ -50,3 +50,10 @@ supplied source archive: 44 files checked, no differences and no missing
 files. The root-level complete driver also runs the retained robustness
 check. Only these retained certificate and stability checks belong to the
 current verification workflow.
+
+Documentation-only update:
+The two references to the unpublished LaTeX source in verify_all.py
+were replaced with references to the accompanying manuscript. No
+certificate data, mathematical checks, or verification logic changed.
+The historical verification logs remain unchanged and retain the original
+output wording. Both checksum lists have been updated for this revision.

@@ -4,7 +4,7 @@
 Run: python3 -I -S verify_all.py --jobs 4
 Requires Python 3.10+ and a C++17 compiler (g++ or c++).
 No optimization, numerical, or third-party Python package is required.
-The analytic reductions and local-to-global identities are in ../fourier_flag_daykin.tex.
+The analytic reductions and local-to-global identities are given in the accompanying manuscript.
 """
 from concurrent.futures import ThreadPoolExecutor
 from fractions import Fraction as F
@@ -125,7 +125,7 @@ def main():
         raise SystemExit(code)
     record('\nALL 31 CERTIFICATES VERIFIED.\n'
            'The finite certificate chain excludes p >= 1/8 in the all-pairs branch.\n'
-           'Together with the analytic reductions in ../fourier_flag_daykin.tex, this proves\n'
+           'Together with the analytic reductions in the accompanying manuscript, this proves\n'
            'delta(F) <= 2^(n-4) for every three-wise union family and every n >= 1.\n'
            f'Elapsed time: {time.monotonic() - start:.1f} seconds.\n')
 
