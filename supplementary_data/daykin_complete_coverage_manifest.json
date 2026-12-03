@@ -1,0 +1,429 @@
+{
+  "description": "Exact closed-interval cover for the remaining counterexample domain",
+  "cover": [
+    "9/40",
+    "13/40"
+  ],
+  "p_interval": [
+    "1/8",
+    "507/4000"
+  ],
+  "bootstrap_files": [
+    "daykin_certificate_1289_20000.json",
+    "daykin_lit_E_exact_t1_8_b1_16_d9_40_1_4.json",
+    "daykin_lit_twocolor_stage1_p6403_50000.json",
+    "daykin_lit_twocolor_stage2_p12763_100000.json",
+    "daykin_lit_twocolor_stage3_p637_5000.json",
+    "daykin_lit_twocolor_cover_q7_40_9_40.json",
+    "daykin_lit_twocolor_cover_q9_40_1_4.json",
+    "daykin_lit_twocolor_cover_q1_4_11_40.json",
+    "daykin_lit_twocolor_cover_q11_40_29_100.json",
+    "daykin_lit_twocolor_cover_q29_100_13_40.json"
+  ],
+  "intervals": [
+    {
+      "file": "daykin_extend_exact_p1_8_507_4000_q9_40_23_100_density.json",
+      "q_interval": [
+        "9/40",
+        "23/100"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "a231c53aa40040d910d80844e9b42a11b3c5e64345f025af411820aff50a4c44",
+      "maximum_deck_numerator": -129460619537384544924316736157505501445561236957440,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-1605414428787010725747975398778590047688011371/775000000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 47,
+        "density_squares": 147,
+        "localized_squares": 0,
+        "rank5_squares": 0
+      }
+    },
+    {
+      "file": "daykin_extend_exact_p1_8_507_4000_q23_100_47_200_density.json",
+      "q_interval": [
+        "23/100",
+        "47/200"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "0781a78ce52a3b165e73888bd982a3a45ad7c1d12a5daf2affa692b1df1c08e0",
+      "maximum_deck_numerator": -81837537289125906681610635180659223861849446449920,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-1014850412811581184047750932299841565747140953/775000000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 48,
+        "density_squares": 140,
+        "localized_squares": 0,
+        "rank5_squares": 0
+      }
+    },
+    {
+      "file": "daykin_extend_exact_p1_8_507_4000_q47_200_6_25_density.json",
+      "q_interval": [
+        "47/200",
+        "6/25"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "74c2ed61853fe122438c6b8d3c624603d0d1fa805f0bf184ab07a3d82ca1f6de",
+      "maximum_deck_numerator": -49525381603204610992422411807600834728452219799040,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-307077018869076209030396898608636128028597593/387500000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 52,
+        "density_squares": 143,
+        "localized_squares": 0,
+        "rank5_squares": 0
+      }
+    },
+    {
+      "file": "daykin_extend_exact_p1_8_507_4000_q6_25_49_200_density.json",
+      "q_interval": [
+        "6/25",
+        "49/200"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "f21a2c84d5ade9118c4b0f63d7cc98e4fecee75d468a4c1b11a16f32113b5864",
+      "maximum_deck_numerator": -16900699415124582017431532539259631150397628004480,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-419164172002097768289472533215764661468195139/1550000000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 47,
+        "density_squares": 148,
+        "localized_squares": 0,
+        "rank5_squares": 0
+      }
+    },
+    {
+      "file": "daykin_extend_exact_p1_8_507_4000_q49_200_1_4_density.json",
+      "q_interval": [
+        "49/200",
+        "1/4"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "d09be72a2e2235f1f390d7216478ee4428e9d3356b64ceb6f6e691cc16098912",
+      "maximum_deck_numerator": -395694938738702575284294531646152462858323040000,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-39255450271696684055981600361721474489913/6200000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 49,
+        "density_squares": 148,
+        "localized_squares": 0,
+        "rank5_squares": 0
+      }
+    },
+    {
+      "file": "daykin_extend_cover_q1_4_51_200.json",
+      "q_interval": [
+        "1/4",
+        "51/200"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "d16e716d9d818c79e7cdc26c24cc08f6df716524844fa1f0755a5140aab63c85",
+      "maximum_deck_numerator": -22494008325226630004113795956427656715349947372800,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-55788711124073983145123501876060656536086179/155000000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 17,
+        "density_squares": 86,
+        "localized_squares": 73,
+        "rank5_squares": 0
+      }
+    },
+    {
+      "file": "daykin_extend_cover_q51_200_13_50.json",
+      "q_interval": [
+        "51/200",
+        "13/50"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "682bf4ca163953330982b8b539a27683afaa6f7f75a7c13467a8d9d7f2a641d2",
+      "maximum_deck_numerator": -139597685882826412209457281336574825966080428816640,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-1731122096761240230772039699114271155333338651/775000000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 13,
+        "density_squares": 111,
+        "localized_squares": 71,
+        "rank5_squares": 6
+      }
+    },
+    {
+      "file": "daykin_extend_cover_q13_50_53_200.json",
+      "q_interval": [
+        "13/50",
+        "53/200"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "164c6f2f3cba1b1ba96c9ff7eaccf324b04bd65dba8424827567fb3d9322e954",
+      "maximum_deck_numerator": -156535496683910457373845032813068223842052773754880,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-242645549175208422268484983899225297374213749/96875000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 11,
+        "density_squares": 101,
+        "localized_squares": 77,
+        "rank5_squares": 8
+      }
+    },
+    {
+      "file": "daykin_compute_force_margin_exact_p1_8_507_4000_q53_200_27_100_density_locpsd_rank5spectrum.json",
+      "q_interval": [
+        "53/200",
+        "27/100"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "42a359535c437c0ff13d703cd6de9780df67b3767db19f838ec22c27deae7c5f",
+      "maximum_deck_numerator": -348968033770723478758573875433708660238303447769600,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-432748057751393202825612444734261731446308839/77500000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 11,
+        "density_squares": 112,
+        "localized_squares": 66,
+        "rank5_squares": 6
+      }
+    },
+    {
+      "file": "daykin_extend_exact_p1_8_507_4000_q27_100_11_40_density_locpsd_rank5spectrum.json",
+      "q_interval": [
+        "27/100",
+        "11/40"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "82e999dd60085b1e336b9a57c1be25399d808380565d9e74d64abd2aabf5cce9",
+      "maximum_deck_numerator": -658183080040679488423486523803877284382951120102400,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-408099628001413373278451465652205657479508383/38750000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 11,
+        "density_squares": 101,
+        "localized_squares": 60,
+        "rank5_squares": 7
+      }
+    },
+    {
+      "file": "daykin_extend_exact_p1_8_507_4000_q11_40_111_400_density_locpsd.json",
+      "q_interval": [
+        "11/40",
+        "111/400"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "66e304c650ae43065fe0873711fde382606e35c501f7fbea53079ed280a79110",
+      "maximum_deck_numerator": -4617763652616490775676019337452161545699414073600,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-11452786836846455296815524150426987960564023/155000000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 23,
+        "density_squares": 116,
+        "localized_squares": 41,
+        "rank5_squares": 0
+      }
+    },
+    {
+      "file": "daykin_extend_exact_p1_8_507_4000_q111_400_7_25_density.json",
+      "q_interval": [
+        "111/400",
+        "7/25"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "c578b79debecc2b0bbd5a46e579db0abec070c693fa05e45549399aa05a4822c",
+      "maximum_deck_numerator": -29085293352646028691638582093230005678283795059840,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-721361442277927298899766420963045775751086187/1550000000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 43,
+        "density_squares": 139,
+        "localized_squares": 0,
+        "rank5_squares": 0
+      }
+    },
+    {
+      "file": "daykin_extend_exact_p1_8_507_4000_q7_25_57_200_density.json",
+      "q_interval": [
+        "7/25",
+        "57/200"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "3efa4708b68d4679ff3f0091ebc70c26fb0d2f5f3e4260c5015308a158e048a8",
+      "maximum_deck_numerator": -16788947794481631805435716777466562834397985178880,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-208196277213313886476137360831678606577355967/775000000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 35,
+        "density_squares": 146,
+        "localized_squares": 0,
+        "rank5_squares": 0
+      }
+    },
+    {
+      "file": "daykin_extend_exact_p1_8_507_4000_q57_200_29_100_density.json",
+      "q_interval": [
+        "57/200",
+        "29/100"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "2d3b1c63a2a6cbfefe32d9fada16d4dfd3ee2e2db688466e06ac561014110e86",
+      "maximum_deck_numerator": -163575806081594525473623482619645441282645363532800,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-101423490874004542084339956981426984922275151/38750000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 27,
+        "density_squares": 155,
+        "localized_squares": 0,
+        "rank5_squares": 0
+      }
+    },
+    {
+      "file": "daykin_extend_exact_p1_8_507_4000_q29_100_59_200_density.json",
+      "q_interval": [
+        "29/100",
+        "59/200"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "07ceb7baef491abaa3952cee986b0cb8b4c0c30559d13d41b78f11b03110dd24",
+      "maximum_deck_numerator": -776465124401694588369053275913502871811925967599360,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-9628783784743236462909886854086097120683605749/775000000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 36,
+        "density_squares": 150,
+        "localized_squares": 0,
+        "rank5_squares": 0
+      }
+    },
+    {
+      "file": "daykin_extend_exact_p1_8_507_4000_q59_200_3_10_density.json",
+      "q_interval": [
+        "59/200",
+        "3/10"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "8fe774ff4070871024d80289716289eb6a52de061d6923501a391c9590c7a1a6",
+      "maximum_deck_numerator": -1739086324105716627741904515302627943338239584364800,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-139135810620337031789386881984657253531285169/5000000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 32,
+        "density_squares": 157,
+        "localized_squares": 0,
+        "rank5_squares": 0
+      }
+    },
+    {
+      "file": "daykin_extend_exact_p1_8_507_4000_q3_10_61_200_density.json",
+      "q_interval": [
+        "3/10",
+        "61/200"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "7c00fe2c86eb9fdedb022a6af4fb92b9981ddc2f1454d46a81353f55579630a6",
+      "maximum_deck_numerator": -3405928083148609861638545481633035229431859488273280,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-84472422697138141409686147857962183269639372229/1550000000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 32,
+        "density_squares": 151,
+        "localized_squares": 0,
+        "rank5_squares": 0
+      }
+    },
+    {
+      "file": "daykin_extend_exact_p1_8_507_4000_q61_200_31_100_density.json",
+      "q_interval": [
+        "61/200",
+        "31/100"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "ac85a6eb4c38a70adfd1eac078e206e7fdc1a489c962a5bbf1e7f30b152ec8cc",
+      "maximum_deck_numerator": -5974982060301195058190887572610103785710872633729280,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-74094519596989026019232236763518152104549511827/775000000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 32,
+        "density_squares": 130,
+        "localized_squares": 0,
+        "rank5_squares": 0
+      }
+    },
+    {
+      "file": "daykin_extend_exact_p1_8_507_4000_q31_100_63_200_density.json",
+      "q_interval": [
+        "31/100",
+        "63/200"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "849df2f8629250648dc5b5c794986e57dad70d662e0650c90bd34941ad4c7005",
+      "maximum_deck_numerator": -9476210127846757133365385983042491156198501371600640,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-117512526386988555721296949194475336758413955501/775000000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 33,
+        "density_squares": 127,
+        "localized_squares": 0,
+        "rank5_squares": 0
+      }
+    },
+    {
+      "file": "daykin_extend_exact_p1_8_507_4000_q63_200_8_25_density.json",
+      "q_interval": [
+        "63/200",
+        "8/25"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "2b34f86d4cb743710cbb31bf4e6b0212b0d2c77eaf348972563b03e892dadea4",
+      "maximum_deck_numerator": -14450554191189581005664046648362058955379964945173760,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-179198340664553335883730737206870770776041231959/775000000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 30,
+        "density_squares": 128,
+        "localized_squares": 0,
+        "rank5_squares": 0
+      }
+    },
+    {
+      "file": "daykin_extend_exact_p1_8_507_4000_q8_25_13_40_density.json",
+      "q_interval": [
+        "8/25",
+        "13/40"
+      ],
+      "lower": "1/8",
+      "upper": "507/4000",
+      "sha256": "852a77a57fa139ffce4879affb4c8944363cbcddb452274cad4cd52a41deef5f",
+      "maximum_deck_numerator": -20701720759039534332180312720146574040480990196678400,
+      "deck_denominator": 62496000000000000000000000000000000000000000000000000000,
+      "bound": "-51343553469840114911161489881315907838494519337/155000000000000000000000000000000000000000000000000",
+      "terms": {
+        "squares": 33,
+        "density_squares": 116,
+        "localized_squares": 0,
+        "rank5_squares": 0
+      }
+    }
+  ],
+  "verification_status": "All 31 certificates passed the packaged independent verifier from scratch",
+  "uniform_negative_margin": "1/1000000000",
+  "verified_command": "python3 -I -S verify_all.py --jobs 4",
+  "verified_log": "full_verification_run.log",
+  "theorem": "For every n >= 1 and every three-wise union family (repetitions allowed), delta(F) <= 2^(n-4)."
+}

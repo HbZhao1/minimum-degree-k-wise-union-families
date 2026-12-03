@@ -1,0 +1,33 @@
+P01 PASS; remaining margin > 0; change / old margin = 0.0
+P02 PASS; remaining margin > 0; change / old margin = 1.0025913293081797e-07
+P03 PASS; remaining margin > 0; change / old margin = 0.0011932824643167775
+P04 PASS; remaining margin > 0; change / old margin = 0.0009775116296645327
+P05 PASS; remaining margin > 0; change / old margin = 0.001037664870695694
+P06 PASS; remaining margin > 0; change / old margin = 0.0005155509929379673
+P07 PASS; remaining margin > 0; change / old margin = 2.3836028403193338e-05
+P08 PASS; remaining margin > 0; change / old margin = 0.0008491407433122223
+P09 PASS; remaining margin > 0; change / old margin = 0.00013950872588277082
+P10 PASS; remaining margin > 0; change / old margin = 4.2949555933453676e-05
+C01 PASS; remaining margin > 0; change / old margin = 6.383801175861674e-05
+C02 PASS; remaining margin > 0; change / old margin = 9.573517168811287e-05
+C03 PASS; remaining margin > 0; change / old margin = 0.00015209163221852005
+C04 PASS; remaining margin > 0; change / old margin = 0.0004546844217806779
+C05 PASS; remaining margin > 0; change / old margin = 0.01386617925689521
+C06 PASS; remaining margin > 0; change / old margin = 0.0007237432203619944
+C07 PASS; remaining margin > 0; change / old margin = 0.0004934433620281813
+C08 PASS; remaining margin > 0; change / old margin = 0.00033880948662961283
+C09 PASS; remaining margin > 0; change / old margin = 0.00011919503105269714
+C10 PASS; remaining margin > 0; change / old margin = 9.721392994115462e-05
+C11 PASS; remaining margin > 0; change / old margin = 0.0008733884984413252
+C12 PASS; remaining margin > 0; change / old margin = 0.00014376499093189294
+C13 PASS; remaining margin > 0; change / old margin = 0.00012192084105485007
+C14 PASS; remaining margin > 0; change / old margin = 1.2846934598933887e-05
+C15 PASS; remaining margin > 0; change / old margin = 7.197455010472847e-06
+C16 PASS; remaining margin > 0; change / old margin = 4.145115840349811e-06
+C17 PASS; remaining margin > 0; change / old margin = 1.98943643292068e-06
+C18 PASS; remaining margin > 0; change / old margin = 1.6781428542370507e-06
+C19 PASS; remaining margin > 0; change / old margin = 6.524764061174862e-07
+C20 PASS; remaining margin > 0; change / old margin = 6.692255666625621e-07
+C21 PASS; remaining margin > 0; change / old margin = 7.25256763957486e-07
+ALL 31 ROBUSTNESS CHECKS PASSED.
+All-pairs branch: p < 1/8 - epsilon; delta < (1 - 8 epsilon) 2^(n-4).

@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "started_at_utc": "2026-12-01T14:02:34.344415+00:00",
+  "python_version": "3.12.14",
+  "driver_sha256": "e7b6044f74345584f6ccc1cd0c1c652d42e5fa2d59cf645ce02f4e5b192c4ae8",
+  "arithmetic": "All mathematical acceptance checks use exact integers or rational numbers. Elapsed times are descriptive.",
+  "runs": [
+    {
+      "name": "core_certificates",
+      "scope": "Full reconstruction of finite configurations, moment counts, 31 rational certificate inequalities, and parameter coverage.",
+      "returncode": 0,
+      "status": "passed",
+      "elapsed_seconds": 207.054,
+      "log": "core_certificates.log",
+      "log_sha256": "1a3c71e5064e9f9b4bbea0401f8a4c843c83abe0d192522525327254c95e5ab2"
+    },
+    {
+      "name": "gap_robustness",
+      "scope": "Exact perturbation bounds for all 31 certificates at epsilon=2^-40, using the original margins reconstructed in the preceding step.",
+      "returncode": 0,
+      "status": "passed",
+      "elapsed_seconds": 2.659,
+      "log": "gap_robustness.log",
+      "log_sha256": "553a68a5e000d7d68169574207f9c7d3408cb4e33da30bccabb21819e92f378c"
+    }
+  ],
+  "elapsed_seconds": 209.723,
+  "completed_at_utc": "2026-12-01T14:06:04.066919+00:00"
+}

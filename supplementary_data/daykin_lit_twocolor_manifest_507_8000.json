@@ -1,0 +1,188 @@
+{
+  "format": "daykin-threewise-two-colour-certificate-chain-v1",
+  "universal_minimum_degree_bound": {
+    "fraction": "507/8000",
+    "decimal": "0.063375",
+    "formula": "delta(F) <= (507/8000) * 2^n"
+  },
+  "equivalent_slice_bound": {
+    "fraction": "507/4000",
+    "decimal": "0.12675"
+  },
+  "integer_consequence": "For every n <= 10, delta(F) <= 2^(n-4). For n < 4 the certified integer bound is zero.",
+  "analytic_reductions": [
+    "Pass to a maximal downward-closed 3-wise union family; this can only increase degrees.",
+    "The missing-pair lemma settles the desired 1/16 bound if any pair is absent.",
+    "Otherwise the complementary up-family is 3-wise intersecting and pairwise 3-intersecting; its density alpha is at most 1/4.",
+    "The elementary cubic spectral estimate settles alpha <= 3/20.",
+    "The high-density E certificate settles alpha in [9/40,1/4].",
+    "It remains to consider alpha in [3/20,9/40], select a coordinate of maximum singleton Fourier magnitude, and write g=f0, h=f1, p=Eg, q=Eh.",
+    "Then g<=h, g intersects no sum of two h-points, h(0)=0 when p>0, and all nontrivial joint Fourier coefficients obey |x|+|y|<=q-p.",
+    "Here p is twice the normalized minimum degree; assume p>=1/8, else the target is already satisfied.",
+    "The initial spectrum certificate gives p<1289/10000. Three one-directional stages tighten the allowed upper bound to 637/5000.",
+    "The cubic inequality q-p-pq-q^2>=0 and p>=1/8 exclude q<=7/40; p+q<=9/20 implies q<=13/40.",
+    "The five closed q intervals in the final certificates cover [7/40,13/40]. The first is impossible; the remaining four give p<=507/4000."
+  ],
+  "no_circular_bootstrap": [
+    "Stage 1 uses only the preceding independently established p<1289/10000 bound.",
+    "Stage 2 uses only stage 1 p<=6403/50000.",
+    "Stage 3 uses only stage 2 p<=12763/100000.",
+    "Every final interval certificate uses only stage 3 p<=637/5000."
+  ],
+  "certificates": [
+    {
+      "file": "daykin_certificate_1289_20000.json",
+      "sha256": "32fb8ff3ab6916bc71b72dd07e0cf782e9f410b904ebd8e148f736baabcb752e",
+      "verifier": "daykin_verify_counterexample.py",
+      "command": "python daykin_verify_counterexample.py daykin_certificate_1289_20000.json",
+      "positive_rational_squares": 28,
+      "lower": "3/20",
+      "upper": "1/4",
+      "t": "1289/10000"
+    },
+    {
+      "file": "daykin_lit_E_exact_t1_8_b1_16_d9_40_1_4.json",
+      "sha256": "445a6cc07e7c2691bf1a7eb17b2588ddf89cd6b3b9bf1ed63e0f86b658654f05",
+      "verifier": "daykin_lit_verify_E.py",
+      "command": "python daykin_lit_verify_E.py daykin_lit_E_exact_t1_8_b1_16_d9_40_1_4.json",
+      "positive_rational_squares": 22,
+      "kind": "E",
+      "density_interval": [
+        "9/40",
+        "1/4"
+      ],
+      "t": "1/8",
+      "b": "1/16"
+    },
+    {
+      "file": "daykin_lit_twocolor_stage1_p6403_50000.json",
+      "sha256": "aab55b5c6f06ff8e2bc34242a424b7cbe07e416938421803c02edafdd021a903",
+      "verifier": "daykin_lit_twocolor_verify.py",
+      "command": "python daykin_lit_twocolor_verify.py daykin_lit_twocolor_stage1_p6403_50000.json",
+      "positive_rational_squares": 69,
+      "kind": "p_bound",
+      "bound": "6403/50000",
+      "lower": "1/8",
+      "upper": "1289/10000",
+      "previous_certificate": "daykin_certificate_1289_20000.json",
+      "verification": "Exact integer/Fraction reconstruction passed; full GL4 coverage and all local residuals checked. The retained bound is rounded upward from the independently verified stronger checkpoint."
+    },
+    {
+      "file": "daykin_lit_twocolor_stage2_p12763_100000.json",
+      "sha256": "a2dca1fff55684fa43fb318c26ff0f7c3ef0a0f4af1bc606783d2cd0bc16c059",
+      "verifier": "daykin_lit_twocolor_verify.py",
+      "command": "python daykin_lit_twocolor_verify.py daykin_lit_twocolor_stage2_p12763_100000.json",
+      "positive_rational_squares": 68,
+      "kind": "p_bound",
+      "bound": "12763/100000",
+      "lower": "1/8",
+      "upper": "6403/50000",
+      "previous_certificate": "daykin_lit_twocolor_stage1_p6403_50000.json",
+      "verification": "Exact integer/Fraction reconstruction passed; full GL4 coverage and all local residuals checked."
+    },
+    {
+      "file": "daykin_lit_twocolor_stage3_p637_5000.json",
+      "sha256": "94dabbe632586066ecaa25ff2a93c762e11314295723d7a3a23ed4890890dd2e",
+      "verifier": "daykin_lit_twocolor_verify.py",
+      "command": "python daykin_lit_twocolor_verify.py daykin_lit_twocolor_stage3_p637_5000.json",
+      "positive_rational_squares": 69,
+      "kind": "p_bound",
+      "bound": "637/5000",
+      "lower": "1/8",
+      "upper": "12763/100000",
+      "previous_certificate": "daykin_lit_twocolor_stage2_p12763_100000.json",
+      "verification": "Exact integer/Fraction reconstruction passed; full GL4 coverage and all local residuals checked."
+    },
+    {
+      "file": "daykin_lit_twocolor_cover_q7_40_9_40.json",
+      "sha256": "9162a3cb0f1b5627833851de6e1e871f0ce3a784ec12592f8fecb57e1c9e0e53",
+      "verifier": "daykin_lit_twocolor_verify.py",
+      "command": "python daykin_lit_twocolor_verify.py daykin_lit_twocolor_cover_q7_40_9_40.json",
+      "positive_rational_squares": 69,
+      "lower": "1/8",
+      "upper": "637/5000",
+      "q_interval": [
+        "7/40",
+        "9/40"
+      ],
+      "previous_certificate": "daykin_lit_twocolor_stage3_p637_5000.json",
+      "verification": "Exact integer/Fraction reconstruction passed; full GL4 coverage and all local residuals checked."
+    },
+    {
+      "file": "daykin_lit_twocolor_cover_q9_40_1_4.json",
+      "sha256": "e7d8452c26ba35e4f307319dea610cd1c201206b08e9b503300b16863db913ca",
+      "verifier": "daykin_lit_twocolor_verify.py",
+      "command": "python daykin_lit_twocolor_verify.py daykin_lit_twocolor_cover_q9_40_1_4.json",
+      "positive_rational_squares": 71,
+      "kind": "p_bound",
+      "bound": "507/4000",
+      "lower": "1/8",
+      "upper": "637/5000",
+      "q_interval": [
+        "9/40",
+        "1/4"
+      ],
+      "previous_certificate": "daykin_lit_twocolor_stage3_p637_5000.json",
+      "verification": "Exact integer/Fraction reconstruction passed; full GL4 coverage and all local residuals checked."
+    },
+    {
+      "file": "daykin_lit_twocolor_cover_q1_4_11_40.json",
+      "sha256": "19bcb6602ccc36ef39f3c1cf035b6a684953193ddadd6e65f5c162d8cd2a7fac",
+      "verifier": "daykin_lit_twocolor_verify.py",
+      "command": "python daykin_lit_twocolor_verify.py daykin_lit_twocolor_cover_q1_4_11_40.json",
+      "positive_rational_squares": 75,
+      "kind": "p_bound",
+      "bound": "507/4000",
+      "lower": "1/8",
+      "upper": "637/5000",
+      "q_interval": [
+        "1/4",
+        "11/40"
+      ],
+      "previous_certificate": "daykin_lit_twocolor_stage3_p637_5000.json",
+      "verification": "Exact integer/Fraction reconstruction passed; full GL4 coverage and all local residuals checked."
+    },
+    {
+      "file": "daykin_lit_twocolor_cover_q11_40_29_100.json",
+      "sha256": "66e9b1c2a6d7eafb1639b2154bab8ff10148c2827d01c9d19b3a135b653a7ddb",
+      "verifier": "daykin_lit_twocolor_verify.py",
+      "command": "python daykin_lit_twocolor_verify.py daykin_lit_twocolor_cover_q11_40_29_100.json",
+      "positive_rational_squares": 67,
+      "kind": "p_bound",
+      "bound": "507/4000",
+      "lower": "1/8",
+      "upper": "637/5000",
+      "q_interval": [
+        "11/40",
+        "29/100"
+      ],
+      "previous_certificate": "daykin_lit_twocolor_stage3_p637_5000.json",
+      "verification": "Exact integer/Fraction reconstruction passed; full GL4 coverage and all local residuals checked."
+    },
+    {
+      "file": "daykin_lit_twocolor_cover_q29_100_13_40.json",
+      "sha256": "126066bdcb73b102b386c43b8b15a2e35efcad2902762d5cf98e4ef33a23a930",
+      "verifier": "daykin_lit_twocolor_verify.py",
+      "command": "python daykin_lit_twocolor_verify.py daykin_lit_twocolor_cover_q29_100_13_40.json",
+      "positive_rational_squares": 68,
+      "kind": "p_bound",
+      "bound": "507/4000",
+      "lower": "1/8",
+      "upper": "637/5000",
+      "q_interval": [
+        "29/100",
+        "13/40"
+      ],
+      "previous_certificate": "daykin_lit_twocolor_stage3_p637_5000.json",
+      "verification": "Exact integer/Fraction reconstruction passed; full GL4 coverage and all local residuals checked."
+    }
+  ],
+  "standalone_verifier_files": [
+    "daykin_verify_counterexample.py",
+    "daykin_lit_verify_E.py",
+    "daykin_verify_certificate.py",
+    "daykin_lit_twocolor_verify.py"
+  ],
+  "data_independence": "The two-colour verifier uses no NumPy, SciPy, Sympy or cached data tables. It directly enumerates all 20160 invertible linear maps, checks the 115 representatives cover all 157346 legal pairs, reconstructs the 42 moments and the used flag coefficients, and verifies every square and residual with integers and Fractions.",
+  "research_status": "This is a proved partial bound and a complete result for n<=10. It does not prove the general k=3 conjectured 1/16 constant. No novelty or literature-record claim is asserted."
+}

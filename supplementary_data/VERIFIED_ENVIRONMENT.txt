@@ -1,0 +1,52 @@
+VERIFICATION RECORD -- 1 DECEMBER 2026
+
+Command (archive root):
+    python3 -I -S verify_complete.py --jobs 4
+
+Machine-readable record:
+    ../verification_logs/verification_summary.json
+
+Observed overall status: passed
+Started:   2026-12-01T14:02:34.344415+00:00 (UTC)
+Completed: 2026-12-01T14:06:04.066919+00:00 (UTC)
+Observed Python version: 3.12.14
+Total elapsed time: 209.723 seconds
+
+Component 1 -- core_certificates
+Scope: full reconstruction of finite configurations and moment counts,
+all 31 rational certificate inequalities, and parameter coverage.
+Observed exit status: 0 (passed)
+Elapsed time: 207.054 seconds
+Log: ../verification_logs/core_certificates.log
+
+Component 2 -- gap_robustness
+Scope: exact perturbation bounds for all 31 certificates at epsilon =
+2^-40, using the original margins reconstructed in Component 1.
+Observed exit status: 0 (passed)
+Elapsed time: 2.659 seconds
+Log: ../verification_logs/gap_robustness.log
+Exact report: ../verification_logs/gap_robustness_40.json
+
+Final marker:
+    ALL 31 CERTIFICATES AND ALL 31 STABILITY CHECKS PASSED.
+
+All mathematical acceptance checks use exact integers or rational
+numbers. Elapsed times are descriptive, not acceptance criteria.
+
+Required portable interface:
+Python >= 3.10; GCC or Clang C++17 compiler available as g++ or c++;
+Python standard library only. C++ sources are rebuilt during verification.
+Assertions must remain enabled. No LP/SDP solver is a runtime dependency.
+
+The manuscript places the four-wise proof in Section 2, the three-wise
+proof in Section 3, the local statistics in Appendix A, and verification
+and stability margins in Appendix B.
+
+File identity audit:
+The 31 certificate JSON files, two JSON manifests, two binary data files,
+seven Python files (including verify_all.py), and two C++ files in this
+directory are byte-for-byte identical to the corresponding files in the
+supplied source archive: 44 files checked, no differences and no missing
+files. The root-level complete driver also runs the retained robustness
+check. Only these retained certificate and stability checks belong to the
+current verification workflow.

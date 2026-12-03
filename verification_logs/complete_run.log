@@ -1,0 +1,5 @@
+Running core_certificates: Full reconstruction of finite configurations, moment counts, 31 rational certificate inequalities, and parameter coverage.
+core_certificates: PASSED
+Running gap_robustness: Exact perturbation bounds for all 31 certificates at epsilon=2^-40, using the original margins reconstructed in the preceding step.
+gap_robustness: PASSED
+ALL 31 CERTIFICATES AND ALL 31 STABILITY CHECKS PASSED.

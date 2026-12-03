@@ -1,0 +1,167 @@
+Checked all 31 certificate hashes, the noncircular dependency chain, and exact closed-interval coverage.
+
+daykin_certificate_1289_20000.json
+Rebuilding integer flag counts and rational density/spectral forms...
+Verified 28 positive rational coefficients and 39 strictly negative local totals.
+All 2311 normalized caps covered by explicit, pointwise-verified GL maps.
+VERIFIED: no sum-free family with 3/20 <= alpha <= 1/4 and all nonempty |Fourier coefficients| <= alpha - 1289/10000 .
+With the monotonicity and density reductions, the Daykin degree bound is 1289/20000 * 2^n.
+
+daykin_lit_E_exact_t1_8_b1_16_d9_40_1_4.json
+EXACT VERIFIED: 22 positive rational squares; 0 zero residuals; 39 positive residuals; all 2311 caps covered.
+E_(t,b)<=0 for t= 1/8 b= 1/16 density= ['9/40', '1/4']
+
+daykin_lit_twocolor_stage1_p6403_50000.json
+Verified 115 GL orbits cover all 157346 admissible pairs.
+EXACT VERIFIED: p <= 6403/50000 = 0.12806 ; positive rational squares: 69 ; zero residuals: 0 ; positive residuals: 115
+
+daykin_lit_twocolor_stage2_p12763_100000.json
+Verified 115 GL orbits cover all 157346 admissible pairs.
+EXACT VERIFIED: p <= 12763/100000 = 0.12763 ; positive rational squares: 68 ; zero residuals: 0 ; positive residuals: 115
+
+daykin_lit_twocolor_stage3_p637_5000.json
+Verified 115 GL orbits cover all 157346 admissible pairs.
+EXACT VERIFIED: p <= 637/5000 = 0.1274 ; positive rational squares: 69 ; zero residuals: 0 ; positive residuals: 115
+
+daykin_lit_twocolor_cover_q7_40_9_40.json
+Verified 115 GL orbits cover all 157346 admissible pairs.
+EXACT VERIFIED: strict Farkas contradiction; 69 positive rational squares.
+
+daykin_lit_twocolor_cover_q9_40_1_4.json
+Verified 115 GL orbits cover all 157346 admissible pairs.
+EXACT VERIFIED: p <= 507/4000 = 0.12675 ; positive rational squares: 71 ; zero residuals: 0 ; positive residuals: 115
+
+daykin_lit_twocolor_cover_q1_4_11_40.json
+Verified 115 GL orbits cover all 157346 admissible pairs.
+EXACT VERIFIED: p <= 507/4000 = 0.12675 ; positive rational squares: 75 ; zero residuals: 0 ; positive residuals: 115
+
+daykin_lit_twocolor_cover_q11_40_29_100.json
+Verified 115 GL orbits cover all 157346 admissible pairs.
+EXACT VERIFIED: p <= 507/4000 = 0.12675 ; positive rational squares: 67 ; zero residuals: 0 ; positive residuals: 115
+
+daykin_lit_twocolor_cover_q29_100_13_40.json
+Verified 115 GL orbits cover all 157346 admissible pairs.
+EXACT VERIFIED: p <= 507/4000 = 0.12675 ; positive rational squares: 68 ; zero residuals: 0 ; positive residuals: 115
+
+Verifying all 21 final certificates from reconstructed finite data.
+Rank four: independently verified all 115 orbits and 157346 admissible states.
+Checked all 3155 stored representatives and their direct hyperplane decks.
+Covered 20 full-rank roots; 683088 extensions.
+Covered 40 full-rank roots; 1337124 extensions.
+Covered 60 full-rank roots; 2078419 extensions.
+Covered 80 full-rank roots; 2577355 extensions.
+EXACT COVERAGE VERIFIED: 94 full-rank roots, 3449384 extensions, 115 lower-rank embeddings, precisely 3155 distinct decks.
+EXACT CERTIFICATE VERIFIED: daykin_extend_exact_p1_8_507_4000_q9_40_23_100_density.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(9, 40), Fraction(23, 100)]
+  positive square terms: 47 ; positive density terms: 147 ; positive localized terms: 0 ; positive rank-five spectral terms: 0
+  exact bound: -1605414428787010725747975398778590047688011371/775000000000000000000000000000000000000000000000000
+  approximate bound for display: -2.071502488757433e-06 ; positive residuals: 3154 ; zero residuals: 1
+EXACT CERTIFICATE VERIFIED: daykin_extend_exact_p1_8_507_4000_q23_100_47_200_density.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(23, 100), Fraction(47, 200)]
+  positive square terms: 48 ; positive density terms: 140 ; positive localized terms: 0 ; positive rank-five spectral terms: 0
+  exact bound: -1014850412811581184047750932299841565747140953/775000000000000000000000000000000000000000000000000
+  approximate bound for display: -1.3094844036278466e-06 ; positive residuals: 3154 ; zero residuals: 1
+EXACT CERTIFICATE VERIFIED: daykin_extend_exact_p1_8_507_4000_q47_200_6_25_density.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(47, 200), Fraction(6, 25)]
+  positive square terms: 52 ; positive density terms: 143 ; positive localized terms: 0 ; positive rank-five spectral terms: 0
+  exact bound: -307077018869076209030396898608636128028597593/387500000000000000000000000000000000000000000000000
+  approximate bound for display: -7.924568228879386e-07 ; positive residuals: 3154 ; zero residuals: 1
+EXACT CERTIFICATE VERIFIED: daykin_extend_exact_p1_8_507_4000_q6_25_49_200_density.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(6, 25), Fraction(49, 200)]
+  positive square terms: 47 ; positive density terms: 148 ; positive localized terms: 0 ; positive rank-five spectral terms: 0
+  exact bound: -419164172002097768289472533215764661468195139/1550000000000000000000000000000000000000000000000000
+  approximate bound for display: -2.7042849806586954e-07 ; positive residuals: 3154 ; zero residuals: 1
+EXACT CERTIFICATE VERIFIED: daykin_extend_exact_p1_8_507_4000_q49_200_1_4_density.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(49, 200), Fraction(1, 4)]
+  positive square terms: 49 ; positive density terms: 148 ; positive localized terms: 0 ; positive rank-five spectral terms: 0
+  exact bound: -39255450271696684055981600361721474489913/6200000000000000000000000000000000000000000000000
+  approximate bound for display: -6.331524237370433e-09 ; positive residuals: 3154 ; zero residuals: 1
+EXACT CERTIFICATE VERIFIED: daykin_extend_cover_q1_4_51_200.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(1, 4), Fraction(51, 200)]
+  positive square terms: 17 ; positive density terms: 86 ; positive localized terms: 73 ; positive rank-five spectral terms: 0
+  exact bound: -55788711124073983145123501876060656536086179/155000000000000000000000000000000000000000000000000
+  approximate bound for display: -3.599271685424128e-07 ; positive residuals: 3154 ; zero residuals: 1
+Reconstructed all 86 rank-five moments directly from verified rank-four counts and decks.
+Directly counted all 13888 six-circuits for all 3155 representatives.
+All 3155 x 7 sixth moments also verified by direct enumeration of all six-circuits.
+EXACT CERTIFICATE VERIFIED: daykin_extend_cover_q51_200_13_50.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(51, 200), Fraction(13, 50)]
+  positive square terms: 13 ; positive density terms: 111 ; positive localized terms: 71 ; positive rank-five spectral terms: 6
+  exact bound: -1731122096761240230772039699114271155333338651/775000000000000000000000000000000000000000000000000
+  approximate bound for display: -2.233705931304826e-06 ; positive residuals: 3154 ; zero residuals: 1
+EXACT CERTIFICATE VERIFIED: daykin_extend_cover_q13_50_53_200.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(13, 50), Fraction(53, 200)]
+  positive square terms: 11 ; positive density terms: 101 ; positive localized terms: 77 ; positive rank-five spectral terms: 8
+  exact bound: -242645549175208422268484983899225297374213749/96875000000000000000000000000000000000000000000000
+  approximate bound for display: -2.5047282495505386e-06 ; positive residuals: 3154 ; zero residuals: 1
+EXACT CERTIFICATE VERIFIED: daykin_compute_force_margin_exact_p1_8_507_4000_q53_200_27_100_density_locpsd_rank5spectrum.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(53, 200), Fraction(27, 100)]
+  positive square terms: 11 ; positive density terms: 112 ; positive localized terms: 66 ; positive rank-five spectral terms: 6
+  exact bound: -432748057751393202825612444734261731446308839/77500000000000000000000000000000000000000000000000
+  approximate bound for display: -5.58384590646959e-06 ; positive residuals: 3154 ; zero residuals: 1
+EXACT CERTIFICATE VERIFIED: daykin_extend_exact_p1_8_507_4000_q27_100_11_40_density_locpsd_rank5spectrum.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(27, 100), Fraction(11, 40)]
+  positive square terms: 11 ; positive density terms: 101 ; positive localized terms: 60 ; positive rank-five spectral terms: 7
+  exact bound: -408099628001413373278451465652205657479508383/38750000000000000000000000000000000000000000000000
+  approximate bound for display: -1.053160330326228e-05 ; positive residuals: 3154 ; zero residuals: 1
+EXACT CERTIFICATE VERIFIED: daykin_extend_exact_p1_8_507_4000_q11_40_111_400_density_locpsd.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(11, 40), Fraction(111, 400)]
+  positive square terms: 23 ; positive density terms: 116 ; positive localized terms: 41 ; positive rank-five spectral terms: 0
+  exact bound: -11452786836846455296815524150426987960564023/155000000000000000000000000000000000000000000000000
+  approximate bound for display: -7.388894733449326e-08 ; positive residuals: 3154 ; zero residuals: 1
+EXACT CERTIFICATE VERIFIED: daykin_extend_exact_p1_8_507_4000_q111_400_7_25_density.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(111, 400), Fraction(7, 25)]
+  positive square terms: 43 ; positive density terms: 139 ; positive localized terms: 0 ; positive rank-five spectral terms: 0
+  exact bound: -721361442277927298899766420963045775751086187/1550000000000000000000000000000000000000000000000000
+  approximate bound for display: -4.6539447888898533e-07 ; positive residuals: 3154 ; zero residuals: 1
+EXACT CERTIFICATE VERIFIED: daykin_extend_exact_p1_8_507_4000_q7_25_57_200_density.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(7, 25), Fraction(57, 200)]
+  positive square terms: 35 ; positive density terms: 146 ; positive localized terms: 0 ; positive rank-five spectral terms: 0
+  exact bound: -208196277213313886476137360831678606577355967/775000000000000000000000000000000000000000000000000
+  approximate bound for display: -2.6864035769459854e-07 ; positive residuals: 3154 ; zero residuals: 1
+EXACT CERTIFICATE VERIFIED: daykin_extend_exact_p1_8_507_4000_q57_200_29_100_density.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(57, 200), Fraction(29, 100)]
+  positive square terms: 27 ; positive density terms: 155 ; positive localized terms: 0 ; positive rank-five spectral terms: 0
+  exact bound: -101423490874004542084339956981426984922275151/38750000000000000000000000000000000000000000000000
+  approximate bound for display: -2.61738040965173e-06 ; positive residuals: 3154 ; zero residuals: 1
+EXACT CERTIFICATE VERIFIED: daykin_extend_exact_p1_8_507_4000_q29_100_59_200_density.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(29, 100), Fraction(59, 200)]
+  positive square terms: 36 ; positive density terms: 150 ; positive localized terms: 0 ; positive rank-five spectral terms: 0
+  exact bound: -9628783784743236462909886854086097120683605749/775000000000000000000000000000000000000000000000000
+  approximate bound for display: -1.2424237141604176e-05 ; positive residuals: 3154 ; zero residuals: 1
+EXACT CERTIFICATE VERIFIED: daykin_extend_exact_p1_8_507_4000_q59_200_3_10_density.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(59, 200), Fraction(3, 10)]
+  positive square terms: 32 ; positive density terms: 157 ; positive localized terms: 0 ; positive rank-five spectral terms: 0
+  exact bound: -139135810620337031789386881984657253531285169/5000000000000000000000000000000000000000000000000
+  approximate bound for display: -2.7827162124067406e-05 ; positive residuals: 3154 ; zero residuals: 1
+EXACT CERTIFICATE VERIFIED: daykin_extend_exact_p1_8_507_4000_q3_10_61_200_density.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(3, 10), Fraction(61, 200)]
+  positive square terms: 32 ; positive density terms: 151 ; positive localized terms: 0 ; positive rank-five spectral terms: 0
+  exact bound: -84472422697138141409686147857962183269639372229/1550000000000000000000000000000000000000000000000000
+  approximate bound for display: -5.449833722396009e-05 ; positive residuals: 3154 ; zero residuals: 1
+EXACT CERTIFICATE VERIFIED: daykin_extend_exact_p1_8_507_4000_q61_200_31_100_density.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(61, 200), Fraction(31, 100)]
+  positive square terms: 32 ; positive density terms: 130 ; positive localized terms: 0 ; positive rank-five spectral terms: 0
+  exact bound: -74094519596989026019232236763518152104549511827/775000000000000000000000000000000000000000000000000
+  approximate bound for display: -9.560583173805036e-05 ; positive residuals: 3154 ; zero residuals: 1
+EXACT CERTIFICATE VERIFIED: daykin_extend_exact_p1_8_507_4000_q31_100_63_200_density.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(31, 100), Fraction(63, 200)]
+  positive square terms: 33 ; positive density terms: 127 ; positive localized terms: 0 ; positive rank-five spectral terms: 0
+  exact bound: -117512526386988555721296949194475336758413955501/775000000000000000000000000000000000000000000000000
+  approximate bound for display: -0.0001516290663057917 ; positive residuals: 3154 ; zero residuals: 1
+EXACT CERTIFICATE VERIFIED: daykin_extend_exact_p1_8_507_4000_q63_200_8_25_density.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(63, 200), Fraction(8, 25)]
+  positive square terms: 30 ; positive density terms: 128 ; positive localized terms: 0 ; positive rank-five spectral terms: 0
+  exact bound: -179198340664553335883730737206870770776041231959/775000000000000000000000000000000000000000000000000
+  approximate bound for display: -0.0002312236653736172 ; positive residuals: 3154 ; zero residuals: 1
+EXACT CERTIFICATE VERIFIED: daykin_extend_exact_p1_8_507_4000_q8_25_13_40_density.json
+  kind: rank5_extendibility_farkas ; p interval: 1/8 507/4000 ; q interval: [Fraction(8, 25), Fraction(13, 40)]
+  positive square terms: 33 ; positive density terms: 116 ; positive localized terms: 0 ; positive rank-five spectral terms: 0
+  exact bound: -51343553469840114911161489881315907838494519337/155000000000000000000000000000000000000000000000000
+  approximate bound for display: -0.0003312487320634846 ; positive residuals: 3154 ; zero residuals: 1
+
+ALL 31 CERTIFICATES VERIFIED.
+The finite certificate chain excludes p >= 1/8 in the all-pairs branch.
+Together with the analytic reductions in ../fourier_flag_daykin.tex, this proves
+delta(F) <= 2^(n-4) for every three-wise union family and every n >= 1.
+Elapsed time: 203.2 seconds.
