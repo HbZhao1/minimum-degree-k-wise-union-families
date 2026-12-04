@@ -162,6 +162,6 @@ EXACT CERTIFICATE VERIFIED: daykin_extend_exact_p1_8_507_4000_q8_25_13_40_densit
 
 ALL 31 CERTIFICATES VERIFIED.
 The finite certificate chain excludes p >= 1/8 in the all-pairs branch.
-Together with the analytic reductions in ../fourier_flag_daykin.tex, this proves
+Together with the analytic reductions in the accompanying manuscript, this proves
 delta(F) <= 2^(n-4) for every three-wise union family and every n >= 1.
-Elapsed time: 203.2 seconds.
+Elapsed time: 25.3 seconds.

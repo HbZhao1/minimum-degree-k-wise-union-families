@@ -1,59 +1,35 @@
-VERIFICATION RECORD -- 1 DECEMBER 2026
+VERIFICATION RECORD -- 4 DECEMBER 2026
+The minimum degree of k-wise union families
 
-Command (archive root):
+Command from the archive root:
+
     python3 -I -S verify_complete.py --jobs 4
 
-Machine-readable record:
-    ../verification_logs/verification_summary.json
+Archived output directory: ../verification_logs/ (relative to this file)
 
-Observed overall status: passed
-Started:   2026-12-01T14:02:34.344415+00:00 (UTC)
-Completed: 2026-12-01T14:06:04.066919+00:00 (UTC)
-Observed Python version: 3.12.14
-Total elapsed time: 209.723 seconds
+Started (UTC)      2026-12-04T08:53:30.159478+00:00
+Completed (UTC)    2026-12-04T08:53:57.148864+00:00
+Python             3.12.16
+Total elapsed      26.989 s
+core_certificates  exit 0, 25.407 s
+gap_robustness     exit 0,  1.581 s
 
-Component 1 -- core_certificates
-Scope: full reconstruction of finite configurations and moment counts,
-all 31 rational certificate inequalities, and parameter coverage.
-Observed exit status: 0 (passed)
-Elapsed time: 207.054 seconds
-Log: ../verification_logs/core_certificates.log
+verification_summary.json records the driver digest, exit codes, elapsed
+times and component log digests. complete_run.log records the driver
+output. core_certificates.log records the 31 original certificate checks.
+gap_robustness.log and gap_robustness_40.json record the 31 perturbation
+checks at epsilon = 2^-40 and their exact rational margins.
 
-Component 2 -- gap_robustness
-Scope: exact perturbation bounds for all 31 certificates at epsilon =
-2^-40, using the original margins reconstructed in Component 1.
-Observed exit status: 0 (passed)
-Elapsed time: 2.659 seconds
-Log: ../verification_logs/gap_robustness.log
-Exact report: ../verification_logs/gap_robustness_40.json
+SHA-256 values in the verification summary:
 
-Final marker:
-    ALL 31 CERTIFICATES AND ALL 31 STABILITY CHECKS PASSED.
+  verify_complete.py
+  e7b6044f74345584f6ccc1cd0c1c652d42e5fa2d59cf645ce02f4e5b192c4ae8
+  core_certificates.log
+  b4421696579ed93216c73aa7cb3ec25e43181572e063bcb159c37fc9c5e32bf2
+  gap_robustness.log
+  553a68a5e000d7d68169574207f9c7d3408cb4e33da30bccabb21819e92f378c
 
-All mathematical acceptance checks use exact integers or rational
-numbers. Elapsed times are descriptive, not acceptance criteria.
-
-Required portable interface:
-Python >= 3.10; GCC or Clang C++17 compiler available as g++ or c++;
-Python standard library only. C++ sources are rebuilt during verification.
-Assertions must remain enabled. No LP/SDP solver is a runtime dependency.
-
-The manuscript places the four-wise proof in Section 2, the three-wise
-proof in Section 3, the local statistics in Appendix A, and verification
-and stability margins in Appendix B.
-
-File identity audit (at the time of the recorded verification):
-The 31 certificate JSON files, two JSON manifests, two binary data files,
-seven Python files (including verify_all.py), and two C++ files in this
-directory are byte-for-byte identical to the corresponding files in the
-supplied source archive: 44 files checked, no differences and no missing
-files. The root-level complete driver also runs the retained robustness
-check. Only these retained certificate and stability checks belong to the
-current verification workflow.
-
-Documentation-only update:
-The two references to the unpublished LaTeX source in verify_all.py
-were replaced with references to the accompanying manuscript. No
-certificate data, mathematical checks, or verification logic changed.
-The historical verification logs remain unchanged and retain the original
-output wording. Both checksum lists have been updated for this revision.
+The 44 computational files in this directory (31 certificates, two
+manifests, two binary data files, seven Python files and two C++
+sources) and both root-level Python scripts match the source ZIP
+identified in ../README.md byte for byte.
