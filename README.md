@@ -1,7 +1,6 @@
 # The minimum degree of k-wise union families
 
-Computational supplement for the separately distributed manuscript, PDF SHA-256
-`117b5757a5fa91fc4b0ea105d81197f44fbb09640ccff0d072133a5659af9e73`.
+Computational supplement for the separately distributed manuscript *The minimum degree of k-wise union families*.
 Section 3.3 develops the finite models. Section 3.4 gives the rational certificate chain and the uniform three-wise gap used in Section 4. Appendix A describes the computational verification.
 
 ## Verify the archive and reproduce the calculation
